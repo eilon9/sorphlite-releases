@@ -105,15 +105,6 @@
     text-decoration:none; display:inline-flex; justify-content:center; align-items:center; gap:8px;
   }
   .btn:hover{ background:#5dffa4; }
-  .steps{
-    margin:12px 0 0; padding:12px 0 0; width:100%;
-    border-top:1px dashed var(--line-soft);
-    text-align:left; font-size:11px; line-height:1.65; color:var(--ink-dim);
-    list-style:none; counter-reset:step;
-  }
-  .steps li{ counter-increment:step; display:flex; gap:8px; }
-  .steps li::before{ content:counter(step) "."; color:var(--green); flex:none; }
-  .steps code{ color:var(--ink); font-family:inherit; overflow-wrap:anywhere; }
   .cta-meta{ font-size:11.5px; color:var(--ink-faint); letter-spacing:.04em; line-height:1.8; }
   .cta-meta a{ color:var(--ink-dim); }
   .cta-meta a:hover{ color:var(--ink); }
@@ -169,21 +160,11 @@
           <span class="os">Windows</span>
           <span class="fmt">Windows 10+ &middot; 64-bit</span>
           <a class="btn" id="dl-win" href="#">Download for Windows</a>
-          <ol class="steps">
-            <li><span>Run the installer. If Windows shows &ldquo;Windows protected your PC&rdquo;, click <b>More info &rarr; Run anyway</b>.</span></li>
-            <li><span>It installs to <code>C:\Program Files\Common Files\VST3</code>.</span></li>
-            <li><span>Rescan plugins in your DAW.</span></li>
-          </ol>
         </div>
         <div class="platform">
           <span class="os">macOS</span>
           <span class="fmt">macOS 11+ &middot; Apple Silicon &amp; Intel</span>
           <a class="btn" id="dl-mac" href="#">Download for macOS</a>
-          <ol class="steps">
-            <li><span>Open the <code>.dmg</code>.</span></li>
-            <li><span>Drag <code>SorphSampler.vst3</code> onto the <b>VST3 Plug-Ins</b> folder and enter your password.</span></li>
-            <li><span>Rescan plugins in your DAW.</span></li>
-          </ol>
         </div>
       </div>
 

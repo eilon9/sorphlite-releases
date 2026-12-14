@@ -105,6 +105,8 @@
     text-decoration:none; display:inline-flex; justify-content:center; align-items:center; gap:8px;
   }
   .btn:hover{ background:#5dffa4; }
+  .alt-dl{ font-size:11px; color:var(--ink-dim); letter-spacing:.02em; margin-top:4px; }
+  .alt-dl:hover{ color:var(--green); }
   .cta-meta{ font-size:11.5px; color:var(--ink-faint); letter-spacing:.04em; line-height:1.8; }
   .cta-meta a{ color:var(--ink-dim); }
   .cta-meta a:hover{ color:var(--ink); }
@@ -160,6 +162,7 @@
           <span class="os">Windows</span>
           <span class="fmt">Windows 10+ &middot; 64-bit</span>
           <a class="btn" id="dl-win" href="#">Download for Windows</a>
+          <a class="alt-dl" id="dl-win-zip" href="#">or get the VST3 as a .zip</a>
         </div>
         <div class="platform">
           <span class="os">macOS</span>
@@ -183,6 +186,7 @@
   var base = REPO + "/releases/download/v" + VERSION + "/";
 
   document.getElementById("dl-win").href = base + "SorphSampler-" + VERSION + "-Windows-Setup.exe";
+  document.getElementById("dl-win-zip").href = base + "SorphSampler-" + VERSION + "-Windows-VST3.zip";
   document.getElementById("dl-mac").href = base + "SorphSampler-" + VERSION + "-macOS.dmg";
   document.querySelectorAll(".ver").forEach(function(el){ el.textContent = VERSION; });
 
